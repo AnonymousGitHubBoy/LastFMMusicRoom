@@ -1,0 +1,41 @@
+body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f4f4f9; padding-bottom: 50px; }
+.section-header { padding: 10px 15px; color: white; font-weight: bold; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; }
+
+/* Water Green Theme */
+.header-green { background-color: #2a9d8f; }
+.all-songs-btn { display: block; width: 100%; padding: 12px; background: white; border: 1px solid #2a9d8f; border-top: none; color: #2a9d8f; cursor: pointer; font-size: 14px; margin-bottom: 20px; transition: 0.2s; }
+.all-songs-btn:hover { background: #e9f5f4; }
+#history-modal h2 { color: #2a9d8f; }
+
+/* Deep Blue Theme */
+.header-blue { background-color: #264653; margin-top: 20px; }
+.sub-header-blue { color: #264653; padding: 15px 15px 5px 15px; background: white; font-weight: bold; border: 1px solid #ddd; border-bottom: none; font-size: 14px; }
+.all-songs-btn-blue { display: block; width: 100%; padding: 12px; background: white; border: 1px solid #264653; border-top: none; color: #264653; cursor: pointer; font-size: 14px; margin-bottom: 20px; transition: 0.2s; }
+.all-songs-btn-blue:hover { background: #e9edef; }
+.play-btn.playing { background: #264653 !important; opacity: 1; }
+
+/* List Styles */
+.track-list { list-style: none; padding: 0; margin: 0; background: white; border: 1px solid #ddd; border-top: none; }
+.track-item { display: flex; align-items: center; padding: 10px 15px; border-bottom: 1px solid #eee; }
+.track-info { flex-grow: 1; margin-left: 15px; overflow: hidden; }
+.track-title { font-weight: bold; font-size: 14px; margin: 0; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.track-artist { color: #666; font-size: 12px; margin: 2px 0 0 0; }
+.track-time { color: #999; font-size: 11px; margin-left: 10px; }
+.chevron { color: #ccc; font-size: 18px; margin-left: 10px; }
+.search-bar { width: 100%; padding: 12px; border: 1px solid #ddd; box-sizing: border-box; outline: none; }
+
+/* Audio Controls */
+.image-container { position: relative; width: 40px; height: 40px; flex-shrink: 0; cursor: pointer; }
+.play-btn {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.6); color: white; border-radius: 50%;
+  width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
+  font-size: 10px; opacity: 0; transition: 0.2s; border: none;
+}
+.image-container:hover .play-btn { opacity: 1; }
+
+/* Modals */
+.modal { display: none; position: fixed; z-index: 200; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); }
+.modal-content { background: white; margin: 10% auto; border-radius: 8px; width: 90%; max-width: 500px; max-height: 70vh; overflow-y: auto; position: relative; }
+.modal-header { display: flex; justify-content: space-between; align-items: center; padding: 15px; border-bottom: 1px solid #eee; position: sticky; top: 0; background: white; z-index: 10; }
+.close-btn { color: #aaa; font-size: 24px; font-weight: bold; cursor: pointer; }

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header-green section-header">
+    <span>Recently Played</span>
+  </div>
+  <ul class="track-list" id="recently-played-list"></ul>
+  <button id="all-songs-btn" class="all-songs-btn">All Songs</button>
+
+  <div class="header-blue section-header">
+    <span>What Should You Play?</span>
+  </div>
+  
+  <div class="sub-header-blue">Now Playing</div>
+  <ul class="track-list" id="now-playing-list"></ul>
+
+  <div class="sub-header-blue">Request a Song</div>
+  <input type="text" class="search-bar" id="suggested-search" placeholder="🔍 Artist and Song Search">
+  <ul class="track-list" id="suggested-list"></ul>
+
+  <button id="all-suggested-btn" class="all-songs-btn-blue">All Songs</button>
+
+  <button id="open-settings" title="Change User" style="position: fixed; bottom: 20px; right: 20px; width: 45px; height: 45px; border-radius: 50%; background: #264653; color: white; border: none; cursor: pointer; font-size: 20px; z-index: 100; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">⚙️</button>
+
+  <div id="history-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Recently Played</h2>
+        <span id="close-modal" class="close-btn">&times;</span>
+      </div>
+      <ul class="track-list" id="modal-track-list"></ul>
+    </div>
+  </div>
+
+  <div id="suggested-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 style="color: #264653;">Suggested Songs</h2>
+        <span id="close-suggested-modal" class="close-btn">&times;</span>
+      </div>
+      <ul class="track-list" id="modal-suggested-list"></ul>
+    </div>
+  </div>
+
+  <div id="settings-modal" class="modal">
+    <div class="modal-content" style="padding: 20px; text-align: center; margin-top: 15%;">
+      <h2 style="color: #264653;">Enter Last.fm Username</h2>
+      <p style="color: #666; font-size: 14px; margin-bottom: 20px;">Enter a username to load their music dashboard.</p>
+      <input type="text" id="username-input" class="search-bar" placeholder="Last.FM Username">
+      <button id="save-username" class="all-songs-btn-blue" style="margin-top: 15px; border: 1px solid #264653;">Save & Load</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
